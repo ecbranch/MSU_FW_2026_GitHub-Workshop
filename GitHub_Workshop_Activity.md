@@ -24,7 +24,7 @@ To start, be careful not to make changes on the same line -- this can introduce 
 
 **Question 3.** If you had to sing an entire song without looking up the lyrics, which would you choose?
 
-*Answer:*
+*Answer:* Rivers and Roads
 
 **Question 4.** Which fictional ecosystem would you study if you could? E.g., the sand dunes of Arrakis, the Misty Mountains of Middle Earth.
 
