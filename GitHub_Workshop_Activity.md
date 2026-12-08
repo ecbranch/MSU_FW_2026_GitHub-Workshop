@@ -16,7 +16,7 @@ To start, be careful not to make changes on the same line -- this can introduce 
 
 **Question 1.** Would you rather be a house fly or an earthworm for a day, and why?
 
-*Answer:* house fly, live fast die young
+*Answer:* house fly!
 
 **Question 2.** Let's pretend that all foods exist a scale of soup -------> salad based on wetness. What is the last food on that scale that is still a soup but not yet a salad?
 
