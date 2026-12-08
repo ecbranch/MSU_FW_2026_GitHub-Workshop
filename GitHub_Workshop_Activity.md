@@ -20,7 +20,7 @@ To start, be careful not to make changes on the same line -- this can introduce 
 
 **Question 2.** Let's pretend that all foods exist a scale of soup -------> salad based on wetness. What is the last food on that scale that is still a soup but not yet a salad?
 
-*Answer:* 
+*Answer:* Chili - really a middle ground food
 
 **Question 3.** If you had to sing an entire song without looking up the lyrics, which would you choose?
 
